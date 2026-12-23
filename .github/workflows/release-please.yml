@@ -2,14 +2,14 @@ name: Prepare release
 
 on:
   push:
-    branches: [master]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
   contents: read
 
 concurrency:
-  group: release-please-master
+  group: release-please-main
   cancel-in-progress: false
 
 jobs:
@@ -32,7 +32,7 @@ jobs:
         uses: googleapis/release-please-action@27f1e904f8f8f51ba798e71484ab92895a74d0dc # v5.0.4
         with:
           token: ${{ github.token }}
-          target-branch: master
+          target-branch: main
           config-file: release-please-config.json
           manifest-file: .release-please-manifest.json
 
@@ -46,12 +46,12 @@ jobs:
           script: |
             const { owner, repo } = context.repo;
             const { data: pulls } = await github.rest.pulls.list({
-              owner, repo, state: 'open', base: 'master', per_page: 100
+              owner, repo, state: 'open', base: 'main', per_page: 100
             });
             const candidates = pulls.filter(pr =>
               pr.user.login === 'github-actions[bot]' &&
               pr.head.repo?.full_name === `${owner}/${repo}` &&
-              pr.head.ref.startsWith('release-please--branches--master--') &&
+              pr.head.ref.startsWith('release-please--branches--main--') &&
               pr.labels.some(label => label.name === 'autorelease: pending') &&
               !pr.draft);
             if (!candidates.length) {
@@ -139,11 +139,11 @@ jobs:
               owner, repo, pull_number: pr.number
             });
             const { data: base } = await github.rest.repos.getBranch({
-              owner, repo, branch: 'master'
+              owner, repo, branch: 'main'
             });
             if (current.state !== 'open' || current.head.sha !== pr.head.sha ||
                 base.commit.sha !== pr.base.sha) {
-              core.info('PR or master changed during checks; the next run will retry.');
+              core.info('PR or main changed during checks; the next run will retry.');
               return;
             }
             // Expected SHA and branch rules prevent merging stale or untested changes.
@@ -171,7 +171,7 @@ jobs:
         uses: googleapis/release-please-action@27f1e904f8f8f51ba798e71484ab92895a74d0dc # v5.0.4
         with:
           token: ${{ github.token }}
-          target-branch: master
+          target-branch: main
           config-file: release-please-config.json
           manifest-file: .release-please-manifest.json
           skip-github-pull-request: true
