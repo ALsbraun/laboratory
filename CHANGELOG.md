@@ -1,5 +1,16 @@
 # Changelog
 
+## [4.2.9](https://github.com/ALsbraun/laboratory/compare/v4.2.8...v4.2.9) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps:** bump the github-actions group with 5 updates ([#1](https://github.com/ALsbraun/laboratory/issues/1)) ([c6b1f4a](https://github.com/ALsbraun/laboratory/commit/c6b1f4a4b39b6757aa9caa276eb79288c00ae142d006365246ad78c11fa53f61))
+* **deps:** lock file maintenance ([#6](https://github.com/ALsbraun/laboratory/issues/6)) ([773d99f](https://github.com/ALsbraun/laboratory/commit/773d99f312abde790d152d3cf674d3f2473e12dbe91cf66f9e528c6a7688593f))
+* **deps:** lock file maintenance ([#7](https://github.com/ALsbraun/laboratory/issues/7)) ([97b4c23](https://github.com/ALsbraun/laboratory/commit/97b4c2375cd9afa5a752ae75cfe0625cfbb6de3714a889f86430a9a80a98c1db))
+* **deps:** update dependency @primer/octicons to ^19.44.0 ([#3](https://github.com/ALsbraun/laboratory/issues/3)) ([8111851](https://github.com/ALsbraun/laboratory/commit/81118516bc6aa7bcb3c1e0008ed22389f25335ebbf149dccd60167c560b383cb))
+* **workflows:** update branch references from master to main ([8840837](https://github.com/ALsbraun/laboratory/commit/88408375ec286e1ed6f3515862991ce4a27a2f20fbab47a172762c6b79d84fa7))
+
 ## [4.2.8](https://github.com/ALsbraun/laboratory/compare/v4.2.7...v4.2.8) (2026-12-14)
 
 
