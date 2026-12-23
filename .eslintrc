@@ -1,0 +1,18 @@
+{
+    "env":{
+        "browser":true,
+        "jquery": true
+    },
+    "extends":"airbnb",
+    "globals":{
+        "browser": true,
+        "Clipboard": true,
+        "localforage": true,
+        "lab": true,
+        "Lab": true
+    },
+    "rules":{
+        "arrow-parens": [2, "as-needed"],
+        "no-param-reassign": 0
+    }
+}
