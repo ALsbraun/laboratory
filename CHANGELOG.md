@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.2.11](https://github.com/ALsbraun/laboratory/compare/v4.2.10...v4.2.11) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** lock file maintenance ([#14](https://github.com/ALsbraun/laboratory/issues/14)) ([722b49d](https://github.com/ALsbraun/laboratory/commit/722b49d48eda1620aab6c04be5216e0c1e37d18516eb6d99fcd9296da557b17c))
+
 ## [4.2.10](https://github.com/ALsbraun/laboratory/compare/v4.2.9...v4.2.10) (2026-12-27)
 
 
